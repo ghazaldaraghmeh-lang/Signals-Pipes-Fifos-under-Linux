@@ -64,22 +64,12 @@ static pid_t start_graphics(void)
     }
 
     if (pid == 0) {
-        struct sigaction sa;
+        /* exec(): replace this child with the GUI stage. */
+        execl("/proc/self/exe", "Olive_Factory",
+              "--stage", "GUI", "-1", "-1", (char *)NULL);
 
-        sigemptyset(&sa.sa_mask);
-        sa.sa_flags = 0;
-        sa.sa_handler = SIG_DFL;
-
-        sigaction(SIGINT, &sa, NULL);
-        sigaction(SIGTERM, &sa, NULL);
-
-        char *gui_argv[] = { (char *)"olive_gui", NULL };
-
-        display_init(1, gui_argv);
-        display_run();
-        display_close();
-
-        _exit(EXIT_SUCCESS);
+        perror("[Main] execl OpenGL display");
+        _exit(127);
     }
 
     return pid;
@@ -139,6 +129,16 @@ static void wait_for_graphics(pid_t pid)
 int main(int argc, char *argv[])
 {
     setvbuf(stdout, NULL, _IONBF, 0);
+
+    /*
+     * exec() stage mode: the factory re-executes itself for every
+     * stage (see process_manager.c).  Must run before anything else
+     * touches shared state such as the timing files.
+     */
+    int stage_rc = run_stage_from_args(argc, argv);
+
+    if (stage_rc != -1)
+        return stage_rc;
 
     ProcessInfo processes[NUM_STAGES];
     int pipes[NUM_PIPES][2];
