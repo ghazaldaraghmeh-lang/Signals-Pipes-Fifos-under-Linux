@@ -1,0 +1,797 @@
+[2026-11-22 23:28:39] [INFO] Supervisor initialized successfully
+[2026-11-22 23:28:39] [STAGE_STARTED] PID=5810 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-11-22 23:28:39] [SENSOR_UPDATE] PID=5810 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-11-22 23:28:39] [SENSOR_UPDATE] PID=5810 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-11-22 23:28:39] [BATCH_ACCEPTED] PID=5810 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-11-22 23:28:39] [STAGE_COMPLETED] PID=5810 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-11-22 23:28:39] [SENSOR_UPDATE] PID=5810 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-11-22 23:28:39] [BATCH_ACCEPTED] PID=5810 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-11-22 23:28:39] [STAGE_COMPLETED] PID=5810 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-11-22 23:28:39] [SENSOR_UPDATE] PID=5810 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-11-22 23:28:40] [BATCH_ACCEPTED] PID=5810 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-11-22 23:28:40] [STAGE_COMPLETED] PID=5810 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-11-22 23:28:40] [SENSOR_UPDATE] PID=5810 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-11-22 23:28:40] [INFO] PID=5810 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-11-22 23:28:40] [STAGE_STARTED] PID=5811 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-11-22 23:28:41] [SENSOR_UPDATE] PID=5811 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-11-22 23:28:41] [STAGE_COMPLETED] PID=5811 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.05%, removed 3.66 kg, left 116.34 kg
+[2026-11-22 23:28:41] [STAGE_STARTED] PID=5812 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-11-22 23:28:41] [STAGE_STARTED] PID=5811 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-11-22 23:28:43] [SENSOR_UPDATE] PID=5811 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-11-22 23:28:43] [STAGE_COMPLETED] PID=5811 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.41%, removed 2.89 kg, left 117.11 kg
+[2026-11-22 23:28:43] [STAGE_STARTED] PID=5811 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-11-22 23:28:45] [SENSOR_UPDATE] PID=5811 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-11-22 23:28:45] [STAGE_COMPLETED] PID=5811 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.92%, removed 5.91 kg, left 114.09 kg
+[2026-11-22 23:28:45] [INFO] PID=5811 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-11-22 23:28:46] [SENSOR_UPDATE] PID=5812 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-11-22 23:28:46] [STAGE_COMPLETED] PID=5812 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.89%, removed 2.19 kg, left 114.15 kg
+[2026-11-22 23:28:46] [STAGE_STARTED] PID=5812 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-11-22 23:28:46] [STAGE_STARTED] PID=5813 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-11-22 23:28:51] [SENSOR_UPDATE] PID=5812 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-11-22 23:28:51] [STAGE_COMPLETED] PID=5812 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.99%, removed 2.33 kg, left 114.79 kg
+[2026-11-22 23:28:51] [STAGE_STARTED] PID=5812 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-11-22 23:28:56] [STAGE_COMPLETED] PID=5813 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-11-22 23:28:56] [STAGE_STARTED] PID=5813 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-11-22 23:28:56] [STAGE_STARTED] PID=5814 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-11-22 23:28:56] [SENSOR_UPDATE] PID=5812 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-11-22 23:28:56] [STAGE_COMPLETED] PID=5812 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.66%, removed 1.89 kg, left 112.20 kg
+[2026-11-22 23:28:56] [INFO] PID=5812 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-11-22 23:29:04] [STAGE_COMPLETED] PID=5814 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-11-22 23:29:04] [STAGE_STARTED] PID=5815 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-11-22 23:29:06] [STAGE_COMPLETED] PID=5813 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-11-22 23:29:06] [STAGE_STARTED] PID=5813 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-11-22 23:29:06] [STAGE_STARTED] PID=5814 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-11-22 23:29:14] [STAGE_COMPLETED] PID=5814 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-11-22 23:29:14] [STAGE_COMPLETED] PID=5815 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.83 kg, water 54.79 kg, pomace 36.53 kg
+[2026-11-22 23:29:14] [BATCH_ACCEPTED] PID=5816 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-11-22 23:29:14] [STAGE_STARTED] PID=5815 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-11-22 23:29:16] [STAGE_COMPLETED] PID=5813 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-11-22 23:29:16] [STAGE_STARTED] PID=5814 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-11-22 23:29:24] [STAGE_COMPLETED] PID=5814 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-11-22 23:29:24] [STAGE_COMPLETED] PID=5815 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.96 kg, water 55.10 kg, pomace 36.73 kg
+[2026-11-22 23:29:24] [BATCH_ACCEPTED] PID=5816 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-11-22 23:29:24] [STAGE_STARTED] PID=5815 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-11-22 23:29:34] [STAGE_COMPLETED] PID=5815 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.44 kg, water 53.86 kg, pomace 35.90 kg
+[2026-11-22 23:29:34] [BATCH_ACCEPTED] PID=5816 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-11-22 23:29:34] [INFO] All production processes completed successfully
+[2026-11-22 23:29:34] [INFO] Factory shutdown completed normally
+[2026-12-01 22:10:35] [INFO] Supervisor initialized successfully
+[2026-12-01 22:10:35] [STAGE_STARTED] PID=556 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:10:36] [SENSOR_UPDATE] PID=556 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:10:36] [SENSOR_UPDATE] PID=556 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:10:36] [BATCH_ACCEPTED] PID=556 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:10:36] [STAGE_COMPLETED] PID=556 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:10:36] [SENSOR_UPDATE] PID=556 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:10:36] [BATCH_ACCEPTED] PID=556 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:10:36] [STAGE_COMPLETED] PID=556 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:10:36] [SENSOR_UPDATE] PID=556 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:10:36] [BATCH_ACCEPTED] PID=556 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:10:36] [STAGE_COMPLETED] PID=556 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:10:37] [STAGE_STARTED] PID=557 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:10:37] [SENSOR_UPDATE] PID=556 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:10:37] [INFO] PID=556 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:10:37] [SENSOR_UPDATE] PID=557 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:10:37] [STAGE_COMPLETED] PID=557 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.91%, removed 4.69 kg, left 115.31 kg
+[2026-12-01 22:10:38] [STAGE_STARTED] PID=557 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:10:38] [STAGE_STARTED] PID=558 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:10:39] [SENSOR_UPDATE] PID=557 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:10:39] [STAGE_COMPLETED] PID=557 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.73%, removed 5.68 kg, left 114.32 kg
+[2026-12-01 22:10:40] [STAGE_STARTED] PID=557 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:10:41] [SENSOR_UPDATE] PID=557 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:10:41] [STAGE_COMPLETED] PID=557 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.38%, removed 5.26 kg, left 114.74 kg
+[2026-12-01 22:10:42] [INFO] PID=557 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:10:42] [SENSOR_UPDATE] PID=558 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:10:42] [STAGE_COMPLETED] PID=558 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.45%, removed 1.68 kg, left 113.64 kg
+[2026-12-01 22:10:43] [STAGE_STARTED] PID=559 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:10:43] [STAGE_STARTED] PID=558 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:10:47] [SENSOR_UPDATE] PID=558 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:10:48] [STAGE_COMPLETED] PID=558 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.87%, removed 2.13 kg, left 112.19 kg
+[2026-12-01 22:10:48] [STAGE_STARTED] PID=558 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:10:52] [STAGE_COMPLETED] PID=559 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:10:53] [STAGE_STARTED] PID=559 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:10:53] [STAGE_STARTED] PID=560 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:10:53] [SENSOR_UPDATE] PID=558 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:10:53] [STAGE_COMPLETED] PID=558 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.69%, removed 1.94 kg, left 112.80 kg
+[2026-12-01 22:10:53] [INFO] PID=558 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:11:00] [STAGE_COMPLETED] PID=560 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:11:00] [STAGE_STARTED] PID=561 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:11:02] [STAGE_COMPLETED] PID=559 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:11:02] [STAGE_STARTED] PID=559 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:11:03] [STAGE_STARTED] PID=560 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:11:10] [STAGE_COMPLETED] PID=560 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:11:11] [STAGE_COMPLETED] PID=561 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.73 kg, water 54.55 kg, pomace 36.36 kg
+[2026-12-01 22:11:11] [BATCH_ACCEPTED] PID=562 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:11:11] [STAGE_STARTED] PID=561 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:11:12] [STAGE_COMPLETED] PID=559 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:11:13] [STAGE_STARTED] PID=560 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:11:20] [STAGE_COMPLETED] PID=560 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:11:21] [STAGE_COMPLETED] PID=561 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.44 kg, water 53.85 kg, pomace 35.90 kg
+[2026-12-01 22:11:21] [BATCH_ACCEPTED] PID=562 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:11:21] [STAGE_STARTED] PID=561 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:11:30] [STAGE_COMPLETED] PID=561 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.56 kg, water 54.15 kg, pomace 36.10 kg
+[2026-12-01 22:11:30] [BATCH_ACCEPTED] PID=562 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:11:30] [INFO] All production processes completed successfully
+[2026-12-01 22:11:30] [INFO] Factory shutdown completed normally
+[2026-12-01 22:12:00] [INFO] Supervisor initialized successfully
+[2026-12-01 22:12:00] [STAGE_STARTED] PID=609 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:12:00] [SENSOR_UPDATE] PID=609 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:12:00] [SENSOR_UPDATE] PID=609 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:01] [BATCH_ACCEPTED] PID=609 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:01] [STAGE_COMPLETED] PID=609 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:01] [STAGE_STARTED] PID=610 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:01] [SENSOR_UPDATE] PID=609 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:01] [BATCH_ACCEPTED] PID=609 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:01] [STAGE_COMPLETED] PID=609 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:01] [SENSOR_UPDATE] PID=609 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:01] [BATCH_ACCEPTED] PID=609 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:01] [STAGE_COMPLETED] PID=609 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:01] [SENSOR_UPDATE] PID=609 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:12:02] [INFO] PID=609 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:12:02] [SENSOR_UPDATE] PID=610 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:02] [STAGE_COMPLETED] PID=610 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.01%, removed 2.41 kg, left 117.59 kg
+[2026-12-01 22:12:02] [STAGE_STARTED] PID=610 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:02] [STAGE_STARTED] PID=611 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:12:04] [SENSOR_UPDATE] PID=610 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:04] [STAGE_COMPLETED] PID=610 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.91%, removed 3.49 kg, left 116.51 kg
+[2026-12-01 22:12:04] [STAGE_STARTED] PID=610 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:06] [SENSOR_UPDATE] PID=610 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:06] [STAGE_COMPLETED] PID=610 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.91%, removed 5.89 kg, left 114.11 kg
+[2026-12-01 22:12:06] [INFO] PID=610 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:12:07] [SENSOR_UPDATE] PID=611 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:12:07] [STAGE_COMPLETED] PID=611 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.67%, removed 1.97 kg, left 115.62 kg
+[2026-12-01 22:12:07] [STAGE_STARTED] PID=612 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:12:07] [STAGE_STARTED] PID=611 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:12:10] [INFO] Emergency shutdown requested
+[2026-12-01 22:12:10] [INFO] Factory safely shut down after emergency request
+[2026-12-01 22:12:43] [INFO] Supervisor initialized successfully
+[2026-12-01 22:12:43] [STAGE_STARTED] PID=644 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:12:43] [SENSOR_UPDATE] PID=644 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:12:43] [SENSOR_UPDATE] PID=644 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:43] [BATCH_ACCEPTED] PID=644 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:43] [STAGE_COMPLETED] PID=644 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:43] [STAGE_STARTED] PID=645 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:43] [SENSOR_UPDATE] PID=644 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:44] [BATCH_ACCEPTED] PID=644 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:44] [STAGE_COMPLETED] PID=644 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:44] [SENSOR_UPDATE] PID=644 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:12:44] [BATCH_ACCEPTED] PID=644 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:12:44] [STAGE_COMPLETED] PID=644 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:12:44] [SENSOR_UPDATE] PID=644 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:12:44] [INFO] PID=644 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:12:45] [SENSOR_UPDATE] PID=645 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:45] [STAGE_COMPLETED] PID=645 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.21%, removed 5.05 kg, left 114.95 kg
+[2026-12-01 22:12:45] [STAGE_STARTED] PID=646 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:12:45] [STAGE_STARTED] PID=645 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:47] [SENSOR_UPDATE] PID=645 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:47] [STAGE_COMPLETED] PID=645 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.58%, removed 3.10 kg, left 116.90 kg
+[2026-12-01 22:12:47] [STAGE_STARTED] PID=645 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:12:49] [SENSOR_UPDATE] PID=645 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:12:49] [STAGE_COMPLETED] PID=645 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.40%, removed 4.08 kg, left 115.92 kg
+[2026-12-01 22:12:49] [INFO] PID=645 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:12:50] [INFO] Emergency shutdown requested
+[2026-12-01 22:12:50] [INFO] Factory safely shut down after emergency request
+[2026-12-01 22:13:02] [INFO] Supervisor initialized successfully
+[2026-12-01 22:13:02] [STAGE_STARTED] PID=675 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:13:02] [SENSOR_UPDATE] PID=675 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:13:03] [SENSOR_UPDATE] PID=675 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:03] [BATCH_ACCEPTED] PID=675 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:03] [STAGE_COMPLETED] PID=675 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:03] [SENSOR_UPDATE] PID=675 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:03] [BATCH_ACCEPTED] PID=675 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:03] [STAGE_COMPLETED] PID=675 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:03] [SENSOR_UPDATE] PID=675 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:03] [BATCH_ACCEPTED] PID=675 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:03] [STAGE_COMPLETED] PID=675 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:03] [SENSOR_UPDATE] PID=675 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:13:04] [INFO] PID=675 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:13:04] [STAGE_STARTED] PID=676 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:13:04] [SENSOR_UPDATE] PID=676 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:13:04] [STAGE_COMPLETED] PID=676 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.52%, removed 4.22 kg, left 115.78 kg
+[2026-12-01 22:13:05] [STAGE_STARTED] PID=677 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:13:05] [STAGE_STARTED] PID=676 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:13:05] [INFO] Emergency shutdown requested
+[2026-12-01 22:13:05] [INFO] Factory safely shut down after emergency request
+[2026-12-01 22:13:46] [INFO] Supervisor initialized successfully
+[2026-12-01 22:13:46] [STAGE_STARTED] PID=708 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:13:46] [SENSOR_UPDATE] PID=708 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:13:46] [SENSOR_UPDATE] PID=708 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:46] [BATCH_ACCEPTED] PID=708 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:46] [STAGE_COMPLETED] PID=708 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:46] [SENSOR_UPDATE] PID=708 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:46] [BATCH_ACCEPTED] PID=708 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:46] [STAGE_COMPLETED] PID=708 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:47] [SENSOR_UPDATE] PID=708 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:13:47] [BATCH_ACCEPTED] PID=708 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:13:47] [STAGE_COMPLETED] PID=708 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:13:47] [STAGE_STARTED] PID=709 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:13:47] [SENSOR_UPDATE] PID=708 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:13:47] [INFO] PID=708 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:13:48] [SENSOR_UPDATE] PID=709 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:13:48] [STAGE_COMPLETED] PID=709 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.64%, removed 5.57 kg, left 114.43 kg
+[2026-12-01 22:13:48] [STAGE_STARTED] PID=709 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:13:48] [STAGE_STARTED] PID=710 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:13:50] [SENSOR_UPDATE] PID=709 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:13:50] [STAGE_COMPLETED] PID=709 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.85%, removed 3.42 kg, left 116.58 kg
+[2026-12-01 22:13:50] [STAGE_STARTED] PID=709 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:13:52] [SENSOR_UPDATE] PID=709 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:13:52] [STAGE_COMPLETED] PID=709 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.01%, removed 4.81 kg, left 115.19 kg
+[2026-12-01 22:13:52] [INFO] PID=709 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:13:53] [SENSOR_UPDATE] PID=710 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:13:53] [STAGE_COMPLETED] PID=710 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.82%, removed 2.08 kg, left 112.34 kg
+[2026-12-01 22:13:53] [STAGE_STARTED] PID=711 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:13:53] [STAGE_STARTED] PID=710 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:13:58] [SENSOR_UPDATE] PID=710 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:13:58] [STAGE_COMPLETED] PID=710 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.93%, removed 1.08 kg, left 115.50 kg
+[2026-12-01 22:13:58] [STAGE_STARTED] PID=710 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:14:03] [STAGE_COMPLETED] PID=711 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:14:03] [SENSOR_UPDATE] PID=710 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:14:03] [STAGE_COMPLETED] PID=710 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.50%, removed 1.73 kg, left 113.46 kg
+[2026-12-01 22:14:03] [STAGE_STARTED] PID=711 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:14:03] [INFO] PID=710 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:14:03] [STAGE_STARTED] PID=712 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:14:11] [STAGE_COMPLETED] PID=712 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:14:11] [STAGE_STARTED] PID=713 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:14:13] [STAGE_COMPLETED] PID=711 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:14:13] [STAGE_STARTED] PID=711 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:14:13] [STAGE_STARTED] PID=712 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:14:21] [STAGE_COMPLETED] PID=712 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:14:21] [STAGE_COMPLETED] PID=713 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.47 kg, water 53.92 kg, pomace 35.95 kg
+[2026-12-01 22:14:21] [BATCH_ACCEPTED] PID=714 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:14:21] [STAGE_STARTED] PID=713 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:14:23] [STAGE_COMPLETED] PID=711 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:14:23] [STAGE_STARTED] PID=712 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:14:31] [STAGE_COMPLETED] PID=712 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:14:31] [STAGE_COMPLETED] PID=713 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.10 kg, water 55.44 kg, pomace 36.96 kg
+[2026-12-01 22:14:31] [BATCH_ACCEPTED] PID=714 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:14:31] [STAGE_STARTED] PID=713 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:14:41] [STAGE_COMPLETED] PID=713 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.69 kg, water 54.46 kg, pomace 36.31 kg
+[2026-12-01 22:14:41] [BATCH_ACCEPTED] PID=714 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:14:41] [INFO] All production processes completed successfully
+[2026-12-01 22:14:41] [INFO] Factory shutdown completed normally
+[2026-12-01 22:15:39] [INFO] Supervisor initialized successfully
+[2026-12-01 22:15:39] [STAGE_STARTED] PID=842 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:15:40] [SENSOR_UPDATE] PID=842 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:15:40] [SENSOR_UPDATE] PID=842 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:15:40] [BATCH_ACCEPTED] PID=842 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:15:40] [STAGE_COMPLETED] PID=842 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:15:40] [SENSOR_UPDATE] PID=842 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:15:40] [BATCH_ACCEPTED] PID=842 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:15:40] [STAGE_COMPLETED] PID=842 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:15:40] [STAGE_STARTED] PID=843 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:15:40] [SENSOR_UPDATE] PID=842 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:15:40] [BATCH_ACCEPTED] PID=842 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:15:41] [STAGE_COMPLETED] PID=842 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:15:41] [SENSOR_UPDATE] PID=842 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:15:41] [INFO] PID=842 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:15:41] [SENSOR_UPDATE] PID=843 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:15:41] [STAGE_COMPLETED] PID=843 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.68%, removed 3.22 kg, left 116.78 kg
+[2026-12-01 22:15:42] [STAGE_STARTED] PID=843 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:15:42] [STAGE_STARTED] PID=844 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:15:43] [SENSOR_UPDATE] PID=843 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:15:43] [STAGE_COMPLETED] PID=843 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.14%, removed 2.57 kg, left 117.43 kg
+[2026-12-01 22:15:44] [STAGE_STARTED] PID=843 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:15:45] [SENSOR_UPDATE] PID=843 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:15:45] [STAGE_COMPLETED] PID=843 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.09%, removed 3.71 kg, left 116.29 kg
+[2026-12-01 22:15:46] [INFO] PID=843 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:15:46] [SENSOR_UPDATE] PID=844 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:15:46] [STAGE_COMPLETED] PID=844 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.49%, removed 1.74 kg, left 115.04 kg
+[2026-12-01 22:15:47] [STAGE_STARTED] PID=845 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:15:47] [STAGE_STARTED] PID=844 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:15:51] [SENSOR_UPDATE] PID=844 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:15:52] [STAGE_COMPLETED] PID=844 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.80%, removed 0.94 kg, left 116.49 kg
+[2026-12-01 22:15:52] [STAGE_STARTED] PID=844 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:15:56] [STAGE_COMPLETED] PID=845 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:15:57] [STAGE_STARTED] PID=845 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:15:57] [STAGE_STARTED] PID=846 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:15:57] [SENSOR_UPDATE] PID=844 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:15:57] [STAGE_COMPLETED] PID=844 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.61%, removed 0.71 kg, left 115.58 kg
+[2026-12-01 22:15:57] [INFO] PID=844 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:16:04] [STAGE_COMPLETED] PID=846 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:16:04] [STAGE_STARTED] PID=847 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:16:06] [STAGE_COMPLETED] PID=845 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:16:06] [STAGE_STARTED] PID=845 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:16:07] [STAGE_STARTED] PID=846 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:16:14] [STAGE_COMPLETED] PID=846 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:16:15] [STAGE_COMPLETED] PID=847 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.01 kg, water 55.22 kg, pomace 36.81 kg
+[2026-12-01 22:16:15] [BATCH_ACCEPTED] PID=848 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:16:15] [STAGE_STARTED] PID=847 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:16:16] [STAGE_COMPLETED] PID=845 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:16:17] [STAGE_STARTED] PID=846 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:16:23] [INFO] Emergency shutdown requested
+[2026-12-01 22:16:23] [INFO] Factory safely shut down after emergency request
+[2026-12-01 22:17:01] [INFO] Supervisor initialized successfully
+[2026-12-01 22:17:01] [STAGE_STARTED] PID=904 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:17:02] [SENSOR_UPDATE] PID=904 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:17:02] [SENSOR_UPDATE] PID=904 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:17:02] [BATCH_ACCEPTED] PID=904 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:17:02] [STAGE_COMPLETED] PID=904 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:17:02] [STAGE_STARTED] PID=905 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:17:02] [SENSOR_UPDATE] PID=904 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:17:02] [BATCH_ACCEPTED] PID=904 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:17:02] [STAGE_COMPLETED] PID=904 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:17:02] [SENSOR_UPDATE] PID=904 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:17:02] [BATCH_ACCEPTED] PID=904 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:17:03] [STAGE_COMPLETED] PID=904 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:17:03] [SENSOR_UPDATE] PID=904 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:17:03] [INFO] PID=904 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:17:03] [SENSOR_UPDATE] PID=905 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:17:04] [STAGE_COMPLETED] PID=905 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.46%, removed 2.95 kg, left 117.05 kg
+[2026-12-01 22:17:04] [STAGE_STARTED] PID=905 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:17:04] [STAGE_STARTED] PID=906 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:17:05] [SENSOR_UPDATE] PID=905 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:17:06] [STAGE_COMPLETED] PID=905 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.69%, removed 4.43 kg, left 115.57 kg
+[2026-12-01 22:17:06] [STAGE_STARTED] PID=905 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:17:07] [SENSOR_UPDATE] PID=905 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:17:08] [STAGE_COMPLETED] PID=905 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.33%, removed 3.99 kg, left 116.01 kg
+[2026-12-01 22:17:08] [INFO] PID=905 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:17:08] [SENSOR_UPDATE] PID=906 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:17:09] [STAGE_COMPLETED] PID=906 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.73%, removed 0.86 kg, left 116.19 kg
+[2026-12-01 22:17:09] [STAGE_STARTED] PID=906 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:17:09] [STAGE_STARTED] PID=907 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:18:50] [INFO] Supervisor initialized successfully
+[2026-12-01 22:18:50] [STAGE_STARTED] PID=974 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:18:50] [SENSOR_UPDATE] PID=974 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:18:51] [SENSOR_UPDATE] PID=974 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:18:51] [BATCH_ACCEPTED] PID=974 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:18:51] [STAGE_COMPLETED] PID=974 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:18:51] [STAGE_STARTED] PID=975 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:18:51] [SENSOR_UPDATE] PID=974 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:18:51] [BATCH_ACCEPTED] PID=974 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:18:51] [STAGE_COMPLETED] PID=974 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:18:51] [SENSOR_UPDATE] PID=974 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:18:51] [BATCH_ACCEPTED] PID=974 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:18:51] [STAGE_COMPLETED] PID=974 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:18:52] [SENSOR_UPDATE] PID=974 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:18:52] [INFO] PID=974 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:18:52] [SENSOR_UPDATE] PID=975 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:18:52] [STAGE_COMPLETED] PID=975 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.38%, removed 2.86 kg, left 117.14 kg
+[2026-12-01 22:18:52] [STAGE_STARTED] PID=975 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:18:53] [STAGE_STARTED] PID=976 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:18:54] [SENSOR_UPDATE] PID=975 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:18:54] [STAGE_COMPLETED] PID=975 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.32%, removed 2.78 kg, left 117.22 kg
+[2026-12-01 22:18:55] [STAGE_STARTED] PID=975 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:18:56] [SENSOR_UPDATE] PID=975 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:18:56] [STAGE_COMPLETED] PID=975 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.29%, removed 3.95 kg, left 116.05 kg
+[2026-12-01 22:18:57] [INFO] PID=975 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:18:57] [SENSOR_UPDATE] PID=976 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:18:57] [STAGE_COMPLETED] PID=976 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.94%, removed 1.10 kg, left 116.04 kg
+[2026-12-01 22:18:58] [STAGE_STARTED] PID=977 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:18:58] [STAGE_STARTED] PID=976 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:19:02] [SENSOR_UPDATE] PID=976 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:19:02] [STAGE_COMPLETED] PID=976 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.05%, removed 1.23 kg, left 115.98 kg
+[2026-12-01 22:19:03] [STAGE_STARTED] PID=976 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:19:07] [STAGE_COMPLETED] PID=977 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:19:07] [STAGE_STARTED] PID=977 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:19:08] [STAGE_STARTED] PID=978 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:19:08] [SENSOR_UPDATE] PID=976 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:19:08] [STAGE_COMPLETED] PID=976 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.97%, removed 2.29 kg, left 113.76 kg
+[2026-12-01 22:19:08] [INFO] PID=976 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:19:15] [STAGE_COMPLETED] PID=978 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:19:15] [STAGE_STARTED] PID=979 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:19:17] [STAGE_COMPLETED] PID=977 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:19:17] [STAGE_STARTED] PID=977 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:20:35] [INFO] Supervisor initialized successfully
+[2026-12-01 22:20:35] [STAGE_STARTED] PID=574 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:20:35] [SENSOR_UPDATE] PID=574 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:20:35] [SENSOR_UPDATE] PID=574 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:20:35] [BATCH_ACCEPTED] PID=574 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:20:35] [STAGE_COMPLETED] PID=574 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:20:36] [SENSOR_UPDATE] PID=574 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:20:36] [BATCH_ACCEPTED] PID=574 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:20:36] [STAGE_COMPLETED] PID=574 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:20:36] [STAGE_STARTED] PID=575 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:20:36] [SENSOR_UPDATE] PID=574 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:20:36] [BATCH_ACCEPTED] PID=574 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:20:36] [STAGE_COMPLETED] PID=574 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:20:36] [SENSOR_UPDATE] PID=574 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:20:36] [INFO] PID=574 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:20:37] [SENSOR_UPDATE] PID=575 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:20:37] [STAGE_COMPLETED] PID=575 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.15%, removed 3.78 kg, left 116.22 kg
+[2026-12-01 22:20:37] [STAGE_STARTED] PID=575 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:20:37] [STAGE_STARTED] PID=576 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:20:39] [SENSOR_UPDATE] PID=575 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:20:39] [STAGE_COMPLETED] PID=575 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.61%, removed 5.53 kg, left 114.47 kg
+[2026-12-01 22:20:39] [STAGE_STARTED] PID=575 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:20:41] [SENSOR_UPDATE] PID=575 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:20:41] [STAGE_COMPLETED] PID=575 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.45%, removed 2.94 kg, left 117.06 kg
+[2026-12-01 22:20:41] [INFO] PID=575 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:20:42] [SENSOR_UPDATE] PID=576 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:20:42] [STAGE_COMPLETED] PID=576 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.93%, removed 1.09 kg, left 115.13 kg
+[2026-12-01 22:20:42] [STAGE_STARTED] PID=577 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:20:42] [STAGE_STARTED] PID=576 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:20:47] [SENSOR_UPDATE] PID=576 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:20:47] [STAGE_COMPLETED] PID=576 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.87%, removed 0.99 kg, left 113.48 kg
+[2026-12-01 22:20:47] [STAGE_STARTED] PID=576 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:20:52] [STAGE_COMPLETED] PID=577 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:20:52] [STAGE_STARTED] PID=577 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:20:52] [STAGE_STARTED] PID=578 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:20:52] [SENSOR_UPDATE] PID=576 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:20:52] [STAGE_COMPLETED] PID=576 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.57%, removed 0.67 kg, left 116.39 kg
+[2026-12-01 22:20:53] [INFO] PID=576 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:21:00] [STAGE_COMPLETED] PID=578 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:21:00] [STAGE_STARTED] PID=579 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:21:02] [STAGE_COMPLETED] PID=577 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:21:02] [STAGE_STARTED] PID=577 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:21:02] [STAGE_STARTED] PID=578 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:21:10] [STAGE_COMPLETED] PID=578 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:21:10] [STAGE_COMPLETED] PID=579 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.03 kg, water 55.26 kg, pomace 36.84 kg
+[2026-12-01 22:21:10] [BATCH_ACCEPTED] PID=580 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:21:10] [STAGE_STARTED] PID=579 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:21:12] [STAGE_COMPLETED] PID=577 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:21:12] [STAGE_STARTED] PID=578 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:21:20] [STAGE_COMPLETED] PID=578 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-01 22:21:20] [STAGE_COMPLETED] PID=579 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.70 kg, water 54.47 kg, pomace 36.31 kg
+[2026-12-01 22:21:20] [BATCH_ACCEPTED] PID=580 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-01 22:21:20] [STAGE_STARTED] PID=579 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-01 22:26:40] [INFO] Supervisor initialized successfully
+[2026-12-01 22:26:41] [STAGE_STARTED] PID=577 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:26:41] [SENSOR_UPDATE] PID=577 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:26:41] [SENSOR_UPDATE] PID=577 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:26:41] [BATCH_ACCEPTED] PID=577 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:26:41] [STAGE_COMPLETED] PID=577 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:26:41] [SENSOR_UPDATE] PID=577 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:26:41] [BATCH_ACCEPTED] PID=577 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:26:41] [STAGE_COMPLETED] PID=577 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:26:41] [SENSOR_UPDATE] PID=577 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:26:41] [BATCH_ACCEPTED] PID=577 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:26:42] [STAGE_COMPLETED] PID=577 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:26:42] [SENSOR_UPDATE] PID=577 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:26:42] [INFO] PID=577 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:26:42] [STAGE_STARTED] PID=578 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:26:42] [SENSOR_UPDATE] PID=578 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:26:43] [STAGE_COMPLETED] PID=578 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.66%, removed 5.60 kg, left 114.40 kg
+[2026-12-01 22:26:43] [STAGE_STARTED] PID=578 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:26:43] [STAGE_STARTED] PID=579 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:26:44] [SENSOR_UPDATE] PID=578 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:26:45] [STAGE_COMPLETED] PID=578 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.74%, removed 4.48 kg, left 115.52 kg
+[2026-12-01 22:26:45] [STAGE_STARTED] PID=578 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:26:47] [SENSOR_UPDATE] PID=578 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:26:47] [STAGE_COMPLETED] PID=578 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.57%, removed 4.29 kg, left 115.71 kg
+[2026-12-01 22:26:47] [INFO] PID=578 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:26:48] [SENSOR_UPDATE] PID=579 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:26:48] [STAGE_COMPLETED] PID=579 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.75%, removed 0.86 kg, left 113.55 kg
+[2026-12-01 22:26:48] [STAGE_STARTED] PID=579 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:26:48] [STAGE_STARTED] PID=580 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:26:53] [SENSOR_UPDATE] PID=579 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:26:53] [STAGE_COMPLETED] PID=579 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.87%, removed 1.01 kg, left 114.51 kg
+[2026-12-01 22:26:53] [STAGE_STARTED] PID=579 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:26:58] [STAGE_COMPLETED] PID=580 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-01 22:26:58] [STAGE_STARTED] PID=580 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:26:58] [STAGE_STARTED] PID=581 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-01 22:26:58] [SENSOR_UPDATE] PID=579 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:26:58] [STAGE_COMPLETED] PID=579 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.12%, removed 1.30 kg, left 114.41 kg
+[2026-12-01 22:26:58] [INFO] PID=579 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-01 22:27:01] [INFO] Emergency shutdown requested
+[2026-12-01 22:27:01] [INFO] Factory safely shut down after emergency request
+[2026-12-01 22:28:31] [INFO] Supervisor initialized successfully
+[2026-12-01 22:28:31] [STAGE_STARTED] PID=632 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-01 22:28:31] [SENSOR_UPDATE] PID=632 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-01 22:28:31] [SENSOR_UPDATE] PID=632 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:28:31] [BATCH_ACCEPTED] PID=632 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:28:31] [STAGE_COMPLETED] PID=632 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:28:31] [SENSOR_UPDATE] PID=632 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:28:31] [BATCH_ACCEPTED] PID=632 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:28:31] [STAGE_COMPLETED] PID=632 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:28:31] [SENSOR_UPDATE] PID=632 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-01 22:28:32] [BATCH_ACCEPTED] PID=632 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-01 22:28:32] [STAGE_COMPLETED] PID=632 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-01 22:28:32] [SENSOR_UPDATE] PID=632 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-01 22:28:32] [INFO] PID=632 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-01 22:28:32] [STAGE_STARTED] PID=633 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:28:33] [SENSOR_UPDATE] PID=633 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:28:33] [STAGE_COMPLETED] PID=633 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.85%, removed 4.62 kg, left 115.38 kg
+[2026-12-01 22:28:33] [STAGE_STARTED] PID=634 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:28:33] [STAGE_STARTED] PID=633 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:28:35] [SENSOR_UPDATE] PID=633 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:28:35] [STAGE_COMPLETED] PID=633 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.21%, removed 3.85 kg, left 116.15 kg
+[2026-12-01 22:28:35] [STAGE_STARTED] PID=633 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-01 22:28:37] [SENSOR_UPDATE] PID=633 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-01 22:28:37] [STAGE_COMPLETED] PID=633 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.12%, removed 4.94 kg, left 115.06 kg
+[2026-12-01 22:28:37] [INFO] PID=633 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-01 22:28:38] [SENSOR_UPDATE] PID=634 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-01 22:28:38] [STAGE_COMPLETED] PID=634 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.42%, removed 1.64 kg, left 113.74 kg
+[2026-12-01 22:28:38] [STAGE_STARTED] PID=635 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-01 22:28:38] [STAGE_STARTED] PID=634 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-01 22:28:39] [INFO] Emergency shutdown requested
+[2026-12-01 22:28:39] [INFO] Factory safely shut down after emergency request
+[2026-12-03 19:11:00] [INFO] Supervisor initialized successfully
+[2026-12-03 19:11:00] [STAGE_STARTED] PID=755 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-03 19:11:00] [SENSOR_UPDATE] PID=755 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-03 19:11:01] [SENSOR_UPDATE] PID=755 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:11:01] [BATCH_ACCEPTED] PID=755 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:11:01] [STAGE_COMPLETED] PID=755 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:11:01] [STAGE_STARTED] PID=756 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:11:01] [SENSOR_UPDATE] PID=755 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:11:01] [BATCH_ACCEPTED] PID=755 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:11:01] [STAGE_COMPLETED] PID=755 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:11:01] [SENSOR_UPDATE] PID=755 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:11:01] [BATCH_ACCEPTED] PID=755 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:11:01] [STAGE_COMPLETED] PID=755 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:11:02] [SENSOR_UPDATE] PID=755 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-03 19:11:02] [INFO] PID=755 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-03 19:11:02] [SENSOR_UPDATE] PID=756 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:11:02] [STAGE_COMPLETED] PID=756 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.84%, removed 3.41 kg, left 116.59 kg
+[2026-12-03 19:11:03] [STAGE_STARTED] PID=756 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:11:03] [STAGE_STARTED] PID=757 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:11:04] [SENSOR_UPDATE] PID=756 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:11:04] [STAGE_COMPLETED] PID=756 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.30%, removed 2.76 kg, left 117.24 kg
+[2026-12-03 19:11:05] [STAGE_STARTED] PID=756 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:11:06] [SENSOR_UPDATE] PID=756 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:11:06] [STAGE_COMPLETED] PID=756 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.55%, removed 3.06 kg, left 116.94 kg
+[2026-12-03 19:11:07] [INFO] PID=756 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-03 19:11:07] [SENSOR_UPDATE] PID=757 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:11:07] [STAGE_COMPLETED] PID=757 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.25%, removed 1.46 kg, left 115.13 kg
+[2026-12-03 19:11:08] [STAGE_STARTED] PID=758 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:11:08] [STAGE_STARTED] PID=757 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:11:12] [SENSOR_UPDATE] PID=757 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:11:13] [STAGE_COMPLETED] PID=757 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.89%, removed 2.22 kg, left 115.03 kg
+[2026-12-03 19:11:13] [STAGE_STARTED] PID=757 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:11:17] [STAGE_COMPLETED] PID=758 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:11:18] [SENSOR_UPDATE] PID=757 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:11:18] [STAGE_COMPLETED] PID=757 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.69%, removed 1.98 kg, left 114.95 kg
+[2026-12-03 19:11:18] [INFO] PID=757 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-03 19:11:18] [STAGE_STARTED] PID=758 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:11:18] [STAGE_STARTED] PID=759 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:11:25] [STAGE_COMPLETED] PID=759 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:11:25] [STAGE_STARTED] PID=760 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:11:27] [STAGE_COMPLETED] PID=758 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:11:27] [STAGE_STARTED] PID=758 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:11:28] [STAGE_STARTED] PID=759 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:11:35] [STAGE_COMPLETED] PID=759 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:11:36] [STAGE_COMPLETED] PID=760 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.03 kg, water 55.26 kg, pomace 36.84 kg
+[2026-12-03 19:11:36] [BATCH_ACCEPTED] PID=761 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:11:36] [STAGE_STARTED] PID=760 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:11:37] [STAGE_COMPLETED] PID=758 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:11:38] [STAGE_STARTED] PID=759 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:11:45] [STAGE_COMPLETED] PID=759 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:11:46] [STAGE_COMPLETED] PID=760 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.01 kg, water 55.21 kg, pomace 36.81 kg
+[2026-12-03 19:11:46] [BATCH_ACCEPTED] PID=761 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:11:46] [STAGE_STARTED] PID=760 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:11:55] [STAGE_COMPLETED] PID=760 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.99 kg, water 55.18 kg, pomace 36.79 kg
+[2026-12-03 19:11:55] [BATCH_ACCEPTED] PID=761 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:11:55] [INFO] All production processes completed successfully
+[2026-12-03 19:11:55] [INFO] Factory shutdown completed normally
+[2026-12-03 19:16:00] [INFO] Supervisor initialized successfully
+[2026-12-03 19:16:00] [STAGE_STARTED] PID=825 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-03 19:16:00] [SENSOR_UPDATE] PID=825 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-03 19:16:01] [SENSOR_UPDATE] PID=825 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:16:01] [BATCH_ACCEPTED] PID=825 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:16:01] [STAGE_COMPLETED] PID=825 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:16:01] [STAGE_STARTED] PID=826 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:16:01] [SENSOR_UPDATE] PID=825 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:16:01] [BATCH_ACCEPTED] PID=825 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:16:01] [STAGE_COMPLETED] PID=825 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:16:01] [SENSOR_UPDATE] PID=825 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:16:01] [BATCH_ACCEPTED] PID=825 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:16:01] [STAGE_COMPLETED] PID=825 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:16:02] [SENSOR_UPDATE] PID=825 Stage=0 Batch=4 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:16:02] [BATCH_ACCEPTED] PID=825 Stage=0 Batch=4 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:16:02] [STAGE_COMPLETED] PID=825 Stage=0 Batch=4 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:16:02] [SENSOR_UPDATE] PID=825 Stage=0 Batch=5 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:16:02] [BATCH_ACCEPTED] PID=825 Stage=0 Batch=5 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:16:02] [STAGE_COMPLETED] PID=825 Stage=0 Batch=5 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:16:02] [SENSOR_UPDATE] PID=825 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-03 19:16:02] [INFO] PID=825 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-03 19:16:02] [SENSOR_UPDATE] PID=826 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:16:02] [STAGE_COMPLETED] PID=826 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.93%, removed 5.92 kg, left 114.08 kg
+[2026-12-03 19:16:03] [STAGE_STARTED] PID=826 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:16:03] [STAGE_STARTED] PID=827 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:16:04] [SENSOR_UPDATE] PID=826 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:16:04] [STAGE_COMPLETED] PID=826 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.66%, removed 3.19 kg, left 116.81 kg
+[2026-12-03 19:16:04] [STAGE_STARTED] PID=826 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:16:06] [SENSOR_UPDATE] PID=826 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:16:06] [STAGE_COMPLETED] PID=826 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.90%, removed 3.48 kg, left 116.52 kg
+[2026-12-03 19:16:06] [STAGE_STARTED] PID=826 Stage=1 Batch=4 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:16:07] [SENSOR_UPDATE] PID=827 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:16:07] [STAGE_COMPLETED] PID=827 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.64%, removed 1.87 kg, left 112.21 kg
+[2026-12-03 19:16:08] [STAGE_STARTED] PID=828 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:16:08] [STAGE_STARTED] PID=827 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:16:08] [SENSOR_UPDATE] PID=826 Stage=1 Batch=4 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:16:08] [STAGE_COMPLETED] PID=826 Stage=1 Batch=4 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.96%, removed 5.95 kg, left 114.05 kg
+[2026-12-03 19:16:09] [STAGE_STARTED] PID=826 Stage=1 Batch=5 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:16:10] [SENSOR_UPDATE] PID=826 Stage=1 Batch=5 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:16:10] [STAGE_COMPLETED] PID=826 Stage=1 Batch=5 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.81%, removed 0.56 kg, left 19.44 kg
+[2026-12-03 19:16:11] [INFO] PID=826 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-03 19:16:12] [SENSOR_UPDATE] PID=827 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:16:12] [STAGE_COMPLETED] PID=827 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.84%, removed 2.15 kg, left 114.67 kg
+[2026-12-03 19:16:13] [STAGE_STARTED] PID=827 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:16:17] [STAGE_COMPLETED] PID=828 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:16:17] [SENSOR_UPDATE] PID=827 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:16:18] [STAGE_COMPLETED] PID=827 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.79%, removed 0.92 kg, left 115.60 kg
+[2026-12-03 19:16:18] [STAGE_STARTED] PID=827 Stage=2 Batch=4 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:16:18] [STAGE_STARTED] PID=828 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:16:18] [STAGE_STARTED] PID=829 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:16:22] [SENSOR_UPDATE] PID=827 Stage=2 Batch=4 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:16:22] [STAGE_COMPLETED] PID=827 Stage=2 Batch=4 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.02%, removed 1.16 kg, left 112.88 kg
+[2026-12-03 19:16:22] [STAGE_STARTED] PID=827 Stage=2 Batch=5 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:16:25] [STAGE_COMPLETED] PID=829 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:16:25] [STAGE_STARTED] PID=830 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:16:27] [STAGE_COMPLETED] PID=828 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:16:27] [SENSOR_UPDATE] PID=827 Stage=2 Batch=5 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:16:27] [STAGE_COMPLETED] PID=827 Stage=2 Batch=5 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.85%, removed 0.36 kg, left 19.08 kg
+[2026-12-03 19:16:28] [INFO] PID=827 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-03 19:16:28] [STAGE_STARTED] PID=828 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:16:28] [STAGE_STARTED] PID=829 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:16:35] [STAGE_COMPLETED] PID=829 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:16:35] [STAGE_COMPLETED] PID=830 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.44 kg, water 53.86 kg, pomace 35.91 kg
+[2026-12-03 19:16:36] [BATCH_ACCEPTED] PID=831 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:16:36] [STAGE_STARTED] PID=830 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:16:37] [STAGE_COMPLETED] PID=828 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:16:37] [STAGE_STARTED] PID=828 Stage=3 Batch=4 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:16:38] [STAGE_STARTED] PID=829 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:16:45] [STAGE_COMPLETED] PID=829 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:16:45] [STAGE_COMPLETED] PID=830 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.93 kg, water 55.04 kg, pomace 36.69 kg
+[2026-12-03 19:16:46] [BATCH_ACCEPTED] PID=831 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:16:46] [STAGE_STARTED] PID=830 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:16:47] [STAGE_COMPLETED] PID=828 Stage=3 Batch=4 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:16:47] [STAGE_STARTED] PID=828 Stage=3 Batch=5 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:16:47] [STAGE_STARTED] PID=829 Stage=4 Batch=4 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:16:55] [STAGE_COMPLETED] PID=829 Stage=4 Batch=4 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:16:55] [STAGE_COMPLETED] PID=830 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.12 kg, water 55.49 kg, pomace 36.99 kg
+[2026-12-03 19:16:55] [STAGE_STARTED] PID=830 Stage=5 Batch=4 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:16:56] [BATCH_ACCEPTED] PID=831 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:16:57] [STAGE_COMPLETED] PID=828 Stage=3 Batch=5 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:16:57] [STAGE_STARTED] PID=829 Stage=4 Batch=5 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:17:02] [INFO] Emergency shutdown requested
+[2026-12-03 19:17:02] [INFO] Factory safely shut down after emergency request
+[2026-12-03 19:26:16] [INFO] Supervisor initialized successfully
+[2026-12-03 19:26:16] [STAGE_STARTED] PID=973 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-03 19:26:16] [SENSOR_UPDATE] PID=973 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-03 19:26:16] [SENSOR_UPDATE] PID=973 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:26:17] [BATCH_ACCEPTED] PID=973 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:26:17] [STAGE_COMPLETED] PID=973 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:26:17] [SENSOR_UPDATE] PID=973 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:26:17] [BATCH_ACCEPTED] PID=973 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:26:17] [STAGE_STARTED] PID=974 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:26:17] [STAGE_COMPLETED] PID=973 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:26:17] [SENSOR_UPDATE] PID=973 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:26:17] [BATCH_ACCEPTED] PID=973 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:26:17] [STAGE_COMPLETED] PID=973 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:26:17] [SENSOR_UPDATE] PID=973 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-03 19:26:18] [INFO] PID=973 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-03 19:26:18] [SENSOR_UPDATE] PID=974 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:26:18] [STAGE_COMPLETED] PID=974 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.01%, removed 2.41 kg, left 117.59 kg
+[2026-12-03 19:26:18] [STAGE_STARTED] PID=974 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:26:18] [STAGE_STARTED] PID=975 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:26:20] [SENSOR_UPDATE] PID=974 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:26:20] [STAGE_COMPLETED] PID=974 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.24%, removed 3.89 kg, left 116.11 kg
+[2026-12-03 19:26:20] [STAGE_STARTED] PID=974 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:26:22] [SENSOR_UPDATE] PID=974 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:26:22] [STAGE_COMPLETED] PID=974 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.97%, removed 3.56 kg, left 116.44 kg
+[2026-12-03 19:26:22] [INFO] PID=974 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-03 19:26:23] [SENSOR_UPDATE] PID=975 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:26:23] [STAGE_COMPLETED] PID=975 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.92%, removed 1.08 kg, left 116.50 kg
+[2026-12-03 19:26:23] [STAGE_STARTED] PID=975 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:26:24] [STAGE_STARTED] PID=976 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:26:28] [SENSOR_UPDATE] PID=975 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:26:28] [STAGE_COMPLETED] PID=975 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.37%, removed 1.59 kg, left 114.53 kg
+[2026-12-03 19:26:28] [STAGE_STARTED] PID=975 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:26:33] [STAGE_COMPLETED] PID=976 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:26:33] [STAGE_STARTED] PID=976 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:26:33] [STAGE_STARTED] PID=977 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:26:34] [SENSOR_UPDATE] PID=975 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:26:34] [STAGE_COMPLETED] PID=975 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.81%, removed 0.94 kg, left 115.50 kg
+[2026-12-03 19:26:34] [INFO] PID=975 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-03 19:26:41] [STAGE_COMPLETED] PID=977 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:26:41] [STAGE_STARTED] PID=978 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:26:43] [STAGE_COMPLETED] PID=976 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:26:43] [STAGE_STARTED] PID=976 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:26:43] [STAGE_STARTED] PID=977 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:26:51] [STAGE_COMPLETED] PID=977 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:26:51] [STAGE_COMPLETED] PID=978 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.30 kg, water 55.92 kg, pomace 37.28 kg
+[2026-12-03 19:26:51] [BATCH_ACCEPTED] PID=979 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:26:52] [STAGE_STARTED] PID=978 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:26:53] [STAGE_COMPLETED] PID=976 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:26:53] [STAGE_STARTED] PID=977 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:27:01] [STAGE_COMPLETED] PID=977 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:27:01] [STAGE_COMPLETED] PID=978 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.91 kg, water 54.97 kg, pomace 36.65 kg
+[2026-12-03 19:27:01] [BATCH_ACCEPTED] PID=979 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:27:02] [STAGE_STARTED] PID=978 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:27:04] [INFO] Emergency shutdown requested
+[2026-12-03 19:27:04] [INFO] Factory safely shut down after emergency request
+[2026-12-03 19:28:54] [INFO] Supervisor initialized successfully
+[2026-12-03 19:28:54] [STAGE_STARTED] PID=1061 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-03 19:28:54] [SENSOR_UPDATE] PID=1061 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-03 19:28:54] [SENSOR_UPDATE] PID=1061 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:28:54] [BATCH_ACCEPTED] PID=1061 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:28:54] [STAGE_COMPLETED] PID=1061 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:28:55] [SENSOR_UPDATE] PID=1061 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:28:55] [STAGE_STARTED] PID=1062 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:28:55] [BATCH_ACCEPTED] PID=1061 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:28:55] [STAGE_COMPLETED] PID=1061 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:28:55] [SENSOR_UPDATE] PID=1061 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-03 19:28:55] [BATCH_ACCEPTED] PID=1061 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-03 19:28:55] [STAGE_COMPLETED] PID=1061 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-03 19:28:55] [SENSOR_UPDATE] PID=1061 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-03 19:28:55] [INFO] PID=1061 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-03 19:28:56] [SENSOR_UPDATE] PID=1062 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:28:56] [STAGE_COMPLETED] PID=1062 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.83%, removed 4.60 kg, left 115.40 kg
+[2026-12-03 19:28:56] [STAGE_STARTED] PID=1062 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:28:56] [STAGE_STARTED] PID=1063 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:28:58] [SENSOR_UPDATE] PID=1062 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:28:58] [STAGE_COMPLETED] PID=1062 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.56%, removed 3.07 kg, left 116.93 kg
+[2026-12-03 19:28:58] [STAGE_STARTED] PID=1062 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-03 19:29:00] [SENSOR_UPDATE] PID=1062 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-03 19:29:00] [STAGE_COMPLETED] PID=1062 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 3.69%, removed 4.43 kg, left 115.57 kg
+[2026-12-03 19:29:00] [INFO] PID=1062 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-03 19:29:01] [SENSOR_UPDATE] PID=1063 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:29:01] [STAGE_COMPLETED] PID=1063 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.00%, removed 1.15 kg, left 114.25 kg
+[2026-12-03 19:29:01] [STAGE_STARTED] PID=1064 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:29:01] [STAGE_STARTED] PID=1063 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:29:06] [SENSOR_UPDATE] PID=1063 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:29:06] [STAGE_COMPLETED] PID=1063 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.52%, removed 0.61 kg, left 116.32 kg
+[2026-12-03 19:29:06] [STAGE_STARTED] PID=1063 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-03 19:29:11] [STAGE_COMPLETED] PID=1064 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:29:11] [STAGE_STARTED] PID=1064 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:29:11] [STAGE_STARTED] PID=1065 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:29:11] [SENSOR_UPDATE] PID=1063 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-03 19:29:11] [STAGE_COMPLETED] PID=1063 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.76%, removed 0.88 kg, left 114.68 kg
+[2026-12-03 19:29:12] [INFO] PID=1063 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-03 19:29:19] [STAGE_COMPLETED] PID=1065 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:29:19] [STAGE_STARTED] PID=1066 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:29:21] [STAGE_COMPLETED] PID=1064 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-03 19:29:21] [STAGE_STARTED] PID=1064 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-03 19:29:21] [STAGE_STARTED] PID=1065 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-03 19:29:29] [STAGE_COMPLETED] PID=1065 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-03 19:29:29] [STAGE_COMPLETED] PID=1066 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.85 kg, water 54.84 kg, pomace 36.56 kg
+[2026-12-03 19:29:29] [BATCH_ACCEPTED] PID=1067 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-03 19:29:29] [STAGE_STARTED] PID=1066 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-03 19:29:30] [INFO] Emergency shutdown requested
+[2026-12-03 19:29:30] [INFO] Factory safely shut down after emergency request
+[2026-12-19 00:38:02] [INFO] Supervisor initialized successfully
+[2026-12-19 00:38:02] [STAGE_STARTED] PID=664 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Reception started
+[2026-12-19 00:38:02] [SENSOR_UPDATE] PID=664 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=1 Message=Container has olives; conveyor running
+[2026-12-19 00:38:02] [SENSOR_UPDATE] PID=664 Stage=0 Batch=1 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-19 00:38:02] [BATCH_ACCEPTED] PID=664 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-19 00:38:02] [STAGE_COMPLETED] PID=664 Stage=0 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-19 00:38:03] [SENSOR_UPDATE] PID=664 Stage=0 Batch=2 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-19 00:38:03] [BATCH_ACCEPTED] PID=664 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-19 00:38:03] [STAGE_COMPLETED] PID=664 Stage=0 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-19 00:38:03] [SENSOR_UPDATE] PID=664 Stage=0 Batch=3 Temp=24.00 Pressure=8.00 Status=2 Message=Sensor update: temperature 24.0 C, pressure 8.0 Bar
+[2026-12-19 00:38:03] [BATCH_ACCEPTED] PID=664 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Batch accepted at Reception
+[2026-12-19 00:38:03] [STAGE_COMPLETED] PID=664 Stage=0 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Reception Batch completed
+[2026-12-19 00:38:03] [SENSOR_UPDATE] PID=664 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Container empty; conveyor stopped
+[2026-12-19 00:38:03] [INFO] PID=664 Stage=0 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Reception finished; downstream can drain pending batches
+[2026-12-19 00:38:03] [STAGE_STARTED] PID=665 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-19 00:38:03] [SENSOR_UPDATE] PID=665 Stage=1 Batch=1 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-19 00:38:04] [STAGE_COMPLETED] PID=665 Stage=1 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.21%, removed 5.05 kg, left 114.95 kg
+[2026-12-19 00:38:04] [STAGE_STARTED] PID=665 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-19 00:38:04] [SENSOR_UPDATE] PID=665 Stage=1 Batch=2 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-19 00:38:04] [STAGE_COMPLETED] PID=665 Stage=1 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 2.94%, removed 3.52 kg, left 116.48 kg
+[2026-12-19 00:38:04] [STAGE_STARTED] PID=665 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Cleaning started
+[2026-12-19 00:38:04] [SENSOR_UPDATE] PID=665 Stage=1 Batch=3 Temp=25.00 Pressure=10.00 Status=1 Message=Sensor update: temperature 25.0 C, pressure 10.0 Bar
+[2026-12-19 00:38:04] [STAGE_COMPLETED] PID=665 Stage=1 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning done: rate 4.01%, removed 4.82 kg, left 115.18 kg
+[2026-12-19 00:38:04] [STAGE_STARTED] PID=666 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-19 00:38:04] [SENSOR_UPDATE] PID=666 Stage=2 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-19 00:38:04] [STAGE_COMPLETED] PID=666 Stage=2 Batch=1 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.60%, removed 1.84 kg, left 113.11 kg
+[2026-12-19 00:38:05] [STAGE_STARTED] PID=666 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-19 00:38:05] [SENSOR_UPDATE] PID=666 Stage=2 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-19 00:38:05] [STAGE_COMPLETED] PID=666 Stage=2 Batch=2 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 0.97%, removed 1.13 kg, left 115.35 kg
+[2026-12-19 00:38:05] [STAGE_STARTED] PID=666 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=1 Message=Washing started
+[2026-12-19 00:38:05] [SENSOR_UPDATE] PID=666 Stage=2 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Sensor update: temperature 27.0 C, pressure 13.0 Bar
+[2026-12-19 00:38:05] [STAGE_COMPLETED] PID=666 Stage=2 Batch=3 Temp=0.00 Pressure=0.00 Status=2 Message=Washing done: rate 1.51%, removed 1.74 kg, left 113.45 kg
+[2026-12-19 00:38:05] [INFO] PID=665 Stage=1 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Cleaning stopped after EOF
+[2026-12-19 00:38:05] [STAGE_STARTED] PID=667 Stage=3 Batch=1 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-19 00:38:05] [INFO] PID=666 Stage=2 Batch=0 Temp=0.00 Pressure=0.00 Status=2 Message=Washing stopped after EOF
+[2026-12-19 00:38:05] [STAGE_COMPLETED] PID=667 Stage=3 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=667 Stage=3 Batch=2 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=668 Stage=4 Batch=1 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-19 00:38:06] [STAGE_COMPLETED] PID=667 Stage=3 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-19 00:38:06] [STAGE_COMPLETED] PID=668 Stage=4 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=667 Stage=3 Batch=3 Temp=27.00 Pressure=13.00 Status=1 Message=Crushing started
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=668 Stage=4 Batch=2 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=669 Stage=5 Batch=1 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-19 00:38:06] [STAGE_COMPLETED] PID=667 Stage=3 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Crushing completed; olive paste ready
+[2026-12-19 00:38:06] [STAGE_COMPLETED] PID=668 Stage=4 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-19 00:38:06] [STAGE_STARTED] PID=668 Stage=4 Batch=3 Temp=30.00 Pressure=20.00 Status=1 Message=Malaxation started
+[2026-12-19 00:38:07] [STAGE_COMPLETED] PID=669 Stage=5 Batch=1 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.62 kg, water 54.29 kg, pomace 36.19 kg
+[2026-12-19 00:38:07] [BATCH_ACCEPTED] PID=670 Stage=6 Batch=1 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-19 00:38:07] [STAGE_STARTED] PID=669 Stage=5 Batch=2 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-19 00:38:07] [STAGE_COMPLETED] PID=668 Stage=4 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Malaxation completed; paste ready for Separation
+[2026-12-19 00:38:07] [STAGE_COMPLETED] PID=669 Stage=5 Batch=2 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 23.07 kg, water 55.37 kg, pomace 36.91 kg
+[2026-12-19 00:38:07] [BATCH_ACCEPTED] PID=670 Stage=6 Batch=2 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-19 00:38:07] [STAGE_STARTED] PID=669 Stage=5 Batch=3 Temp=32.00 Pressure=25.00 Status=1 Message=Separation started
+[2026-12-19 00:38:07] [STAGE_COMPLETED] PID=669 Stage=5 Batch=3 Temp=33.00 Pressure=31.00 Status=1 Message=Separation completed: oil 22.69 kg, water 54.45 kg, pomace 36.30 kg
+[2026-12-19 00:38:07] [BATCH_ACCEPTED] PID=670 Stage=6 Batch=3 Temp=33.00 Pressure=31.00 Status=2 Message=Quality Control: batch ACCEPTED
+[2026-12-19 00:38:07] [INFO] All production processes completed successfully
+[2026-12-19 00:38:07] [INFO] Factory shutdown completed normally
