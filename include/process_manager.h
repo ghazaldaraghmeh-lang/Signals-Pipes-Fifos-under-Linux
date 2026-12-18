@@ -13,6 +13,12 @@ int create_factory_processes(
     const FactoryConfig *config
 );
 
+/*
+ * exec() entry point: if argv is "--stage <NAME> <read_fd> <write_fd>",
+ * run that stage and return its exit code; otherwise return -1.
+ */
+int run_stage_from_args(int argc, char *argv[]);
+
 /* Close pipe file descriptors */
 void close_all_pipes(
     int pipes[][2],
